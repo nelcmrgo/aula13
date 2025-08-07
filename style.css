@@ -1,0 +1,142 @@
+
+/* Espaço para a imagem de fundo */
+body {
+    background-image: url(https://wallpapercat.com/w/full/2/3/e/142813-2560x1350-desktop-hd-dragon-ball-z-wallpaper-image.jpg);
+    background-size: cover;
+    background-position: center;
+}
+/* Importação da fonte local Saiyan Sans */
+@font-face {
+    font-family: 'Saiyan Sans';
+    src: url('saiyan-sans.zip/Saiyan-Sans.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Estilo do corpo do site */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(https://wallpapercat.com/w/full/2/3/e/142813-2560x1350-desktop-hd-dragon-ball-z-wallpaper-image.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-color: #000;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Estilo do título */
+.titulo-dragon-ball {
+    font-family: 'Saiyan Sans', sans-serif;
+    font-size: 5rem;
+    text-align: center;
+    color: #FFA500;
+    text-shadow: 6px 6px 0px #FF0000;
+    margin-bottom: 40px;
+}
+
+/* Estilo das seções */
+.secao {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border: 2px solid #FFA500;
+}
+
+.secao h2 {
+    font-family: 'Saiyan Sans', sans-serif;
+    font-size: 3rem;
+    color: #FFD700;
+    text-shadow: 3px 3px 0px #8B0000;
+    margin-top: 0;
+}
+
+/* Estilo da galeria de personagens com Flexbox para layout responsivo */
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.personagem {
+    width: 200px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    border: 1px solid #FFD700;
+}
+
+.personagem:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #FFD700;
+}
+
+.personagem img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.personagem span {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Media Query para telas menores (celulares) */
+@media (max-width: 600px) {
+    .titulo-dragon-ball {
+        font-size: 3rem;
+    }
+
+    .secao h2 {
+        font-size: 2rem;
+    }
+
+    .personagem {
+        width: 150px;
+    }
+}
+
+div{
+    border: solid 3px black;
+    margin-top: 10px;}
+
+img{
+    display: block;
+    margin: auto;
+    height: 220px;
+    width: 50%;
+}
+div.viloes{
+    border: solid 3px red;
+    display: inline-block;
+    min-height: 200px;
+    min-width: 30%;
+    margin: 10px auto;
+}
+
+div.heroi{
+    border: solid 3px blue;
+    display: inline-block;
+    min-height: 200px;
+    min-width: 30%;
+    margin: 10px auto;
+}
+div.aleatorio{
+    border: solid 3px green;
+    display: inline-block;
+    min-height: 200px;
+    min-width: 30%;
+    margin: 10px auto;
+}
+
